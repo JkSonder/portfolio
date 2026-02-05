@@ -1,0 +1,7 @@
+{
+  "name": "Portfolio - Jemuel Keoxay",
+  "description": "Portfolio professionnel de Jemuel Keoxay, étudiant en BTS SIO SISR. Expertise en administration système, réseau et cybersécurité.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
