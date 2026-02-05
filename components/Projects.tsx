@@ -157,11 +157,19 @@ const MonitoringSim: React.FC = () => {
          <div className="bg-[#0f0f0f] border border-white/5 p-2 rounded overflow-hidden relative">
             <span className="text-[9px] text-gray-400 block mb-1 border-b border-white/5 pb-1">PALO ALTO :: TRAFFIC LOG</span>
             <div className="space-y-1 mt-1 opacity-70">
+<<<<<<< HEAD
                <div className="text-[8px] text-green-500 truncate">ALLOW tcp/443 192.168.1.10 -&gt; WAN</div>
                <div className="text-[8px] text-red-500 truncate">DENY udp/53 10.0.0.5 -&gt; EXT_DNS</div>
                <div className="text-[8px] text-green-500 truncate">ALLOW tcp/80 192.168.1.12 -&gt; WAN</div>
                <div className="text-[8px] text-yellow-500 truncate animate-pulse">WARN tcp/22 45.32.11.2 -&gt; DMZ</div>
                <div className="text-[8px] text-green-500 truncate">ALLOW tcp/443 192.168.1.15 -&gt; WAN</div>
+=======
+               <div className="text-[8px] text-green-500 truncate">ALLOW tcp/443 192.168.1.10 -> WAN</div>
+               <div className="text-[8px] text-red-500 truncate">DENY udp/53 10.0.0.5 -> EXT_DNS</div>
+               <div className="text-[8px] text-green-500 truncate">ALLOW tcp/80 192.168.1.12 -> WAN</div>
+               <div className="text-[8px] text-yellow-500 truncate animate-pulse">WARN tcp/22 45.32.11.2 -> DMZ</div>
+               <div className="text-[8px] text-green-500 truncate">ALLOW tcp/443 192.168.1.15 -> WAN</div>
+>>>>>>> c8341e391fe5855e96672fd89db3288bf61fc2e1
             </div>
             {/* Scanline */}
             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/5 to-transparent h-4 w-full animate-scan pointer-events-none"></div>

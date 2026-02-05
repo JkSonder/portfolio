@@ -50,7 +50,11 @@ const VideoAnimator: React.FC = () => {
 
       <div className="p-6 flex flex-col flex-grow">
         <h3 className="text-lg font-mono text-white mb-4 flex items-center gap-2">
+<<<<<<< HEAD
           <span className="text-blue-500">&gt;</span> INITIALIZE_VEO
+=======
+          <span className="text-blue-500">></span> INITIALIZE_VEO
+>>>>>>> c8341e391fe5855e96672fd89db3288bf61fc2e1
         </h3>
         
         <div className="space-y-4 flex-grow">

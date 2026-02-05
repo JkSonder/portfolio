@@ -374,8 +374,13 @@ const SecOpsMonitor = () => {
              </div>
              <div className="flex-grow text-[7px] text-green-300 font-mono leading-tight overflow-hidden">
                 user@bastion:~$ last<br/>
+<<<<<<< HEAD
                 &gt; admin pts/0 10.0.0.1<br/>
                 &gt; root pts/1 192.168.1.5<br/>
+=======
+                > admin pts/0 10.0.0.1<br/>
+                > root pts/1 192.168.1.5<br/>
+>>>>>>> c8341e391fe5855e96672fd89db3288bf61fc2e1
                 <span className="animate-pulse">_</span>
              </div>
          </div>
@@ -610,10 +615,17 @@ const NetworkScope = () => {
         {/* Logs Wireshark */}
         <div className="bg-black/40 border border-white/5 rounded p-1.5 font-mono text-[8px] text-gray-400 space-y-1">
           <div className="flex justify-between text-blue-400/80">
+<<<<<<< HEAD
             <span>&gt; 192.168.20.5</span><span>DNS_REQ</span>
           </div>
           <div className="flex justify-between text-purple-400/80">
             <span>&gt; Switch_Core</span><span>LLDP_NEIGHBOR</span>
+=======
+            <span>> 192.168.20.5</span><span>DNS_REQ</span>
+          </div>
+          <div className="flex justify-between text-purple-400/80">
+            <span>> Switch_Core</span><span>LLDP_NEIGHBOR</span>
+>>>>>>> c8341e391fe5855e96672fd89db3288bf61fc2e1
           </div>
         </div>
       </div>

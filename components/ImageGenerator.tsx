@@ -37,7 +37,11 @@ const ImageGenerator: React.FC = () => {
 
       <div className="p-6 flex flex-col flex-grow">
         <h3 className="text-lg font-mono text-white mb-4 flex items-center gap-2">
+<<<<<<< HEAD
           <span className="text-primary">&gt;</span> GENERATE_ASSET
+=======
+          <span className="text-primary">></span> GENERATE_ASSET
+>>>>>>> c8341e391fe5855e96672fd89db3288bf61fc2e1
         </h3>
 
         <div className="space-y-4 flex-grow">

@@ -27,10 +27,17 @@ const Hero: React.FC = () => {
             <p className="leading-relaxed">
               <span className="text-primary">root@jemuel:~$</span> profile --fetch<br/>
               <span className="text-gray-400 block mt-2">
+<<<<<<< HEAD
                 &gt; ÉTUDIANT 2ÈME ANNÉE BTS SIO SISR<br/>
                 &gt; PARCOURS : SOLUTIONS D'INFRASTRUCTURE, SYSTÈMES ET RÉSEAUX<br/>
                 &gt; OBJECTIF : RECHERCHE D'ALTERNANCE POUR POURSUIVRE EN BAC+3<br/>
                 &gt; SOFT SKILLS : PERSÉVÉRANT | ESPRIT D'ÉQUIPE | ADAPTABILITÉ<br/>
+=======
+                > ÉTUDIANT 2ÈME ANNÉE BTS SIO SISR<br/>
+                > PARCOURS : SOLUTIONS D'INFRASTRUCTURE, SYSTÈMES ET RÉSEAUX<br/>
+                > OBJECTIF : RECHERCHE D'ALTERNANCE POUR POURSUIVRE EN BAC+3<br/>
+                > SOFT SKILLS : PERSÉVÉRANT | ESPRIT D'ÉQUIPE | ADAPTABILITÉ<br/>
+>>>>>>> c8341e391fe5855e96672fd89db3288bf61fc2e1
               </span>
               <span className="text-primary mt-4 block">root@jemuel:~$</span> <span className="animate-typewriter border-l-2 border-primary ml-1 h-5 inline-block align-middle"></span>
             </p>
